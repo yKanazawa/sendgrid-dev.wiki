@@ -1,3 +1,5 @@
+## curl Request Sample
+
 ```
 curl --request POST \
   --url http://localhost:3030/v3/mail/send \
